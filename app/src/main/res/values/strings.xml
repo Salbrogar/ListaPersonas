@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ListaPersonas</string>
+    <string name="name_salva">Salva</string>
+    <string name="name_abzael">Abzael</string>
+    <string name="name_giovanni">Giovanni</string>
+    <string name="name_ivan">Ivan</string>
+    <string name="name_david">David</string>
+    <string name="name_otro">Otro</string>
+    <string name="roll">Buscar Persona</string>
+</resources>
